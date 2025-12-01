@@ -29,7 +29,7 @@ Inspirée par les standards de la fintech moderne, MiniAladdin offre une platefo
 
 ## 📜 Historique du projet
 
-MiniAladdin est une évolution du projet **Innovmind** (anciennement développé par [@ilyaslahfaouti](https://github.com/ilyaslahfaouti/innovmind)). Notre équipe a repris ce projet pour le transformer en une solution de gestion financière encore plus performante et accessible.
+MiniAladdin est une évolution du projet **Innovmind** . Notre équipe a repris ce projet pour le transformer en une solution de gestion financière encore plus performante et accessible.
 
 **Ancien dépôt** : [https://github.com/ilyaslahfaouti/innovmind](https://github.com/ilyaslahfaouti/innovmind)
 
